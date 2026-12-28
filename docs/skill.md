@@ -52,6 +52,7 @@ description: 一句话说明这个 Skill 做什么，以及什么时候该用它
 
 | 仓库 | 说明 |
 | --- | --- |
+| [ae-pr-video-editing](../skills/ae-pr-video-editing/SKILL.md) | 本仓库自制：AE / PR 使用技巧与工作流速查 Skill |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方 Skills 示例库 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 社区热门工程实践技能库：TDD、调试、代码审查、Git 工作流 |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Vercel 官方技能集，含 Web 设计规范 |

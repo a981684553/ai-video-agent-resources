@@ -2,6 +2,8 @@
 
 从剪辑软件到字幕配音、素材网站和 AI 视频生成，按“能直接上手用”的顺序整理。
 
+> 进阶：Premiere Pro / After Effects 的具体操作、快捷键与排错见 [AE / PR 使用技巧](ae-pr-tips.md)，配套 AI 技能包见 [skills/ae-pr-video-editing](../skills/ae-pr-video-editing/SKILL.md)。
+
 ## 目录
 
 - [1. 剪辑软件](#1-剪辑软件)
@@ -19,6 +21,7 @@
 | CapCut 国际版 | 全平台 | 剪映海外版，网页端也可在线剪辑 | <https://www.capcut.com/> |
 | DaVinci Resolve 达芬奇 | Windows / macOS / Linux | 专业调色 + 剪辑 + 音频 + 特效，免费版已足够日常使用 | <https://www.blackmagicdesign.com/products/davinciresolve> |
 | Adobe Premiere Pro | Windows / macOS | 行业标准剪辑软件，订阅制 | <https://www.adobe.com/products/premiere.html> |
+| Adobe After Effects | Windows / macOS | 动效、合成与特效，常配合 PR 做片头、文字动画 | <https://www.adobe.com/products/aftereffects.html> |
 | Final Cut Pro | macOS | 苹果生态专业剪辑软件，买断制 | <https://www.apple.com/final-cut-pro/> |
 | Blender | 全平台，开源 | 3D 创作套件，自带视频序列编辑器 | <https://www.blender.org/> |
 | Kdenlive | 全平台，开源 | 免费开源剪辑软件 | <https://kdenlive.org/> |
