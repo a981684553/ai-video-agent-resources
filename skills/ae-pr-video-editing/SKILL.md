@@ -1,6 +1,9 @@
 ---
 name: ae-pr-video-editing
 description: Adobe Premiere Pro（PR）与 After Effects（AE）的实用技巧顾问：提供剪辑流程、快捷键、代理剪辑、字幕与音频处理、导出设置、AE 关键帧与表达式、动效包装、AE/PR 动态链接以及常见问题排查。用户在做视频剪辑、AE 动效、PR 操作、导出成片或遇到 AE / PR 报错时使用。
+metadata:
+  display_name: AE / PR 视频剪辑
+  display_description: Premiere Pro 与 After Effects 实操指南：流程、快捷键、字幕音频、动效表达式、导出与排错。
 ---
 
 # AE / PR 视频剪辑与动效助手
@@ -30,15 +33,31 @@ description: Adobe Premiere Pro（PR）与 After Effects（AE）的实用技巧�
 - 素材只引用不嵌入：不要移动或重命名导入后的原始素材；大改前另存 `项目名_v02`。
 - 默认导出：H.264、匹配源、VBR 2 次；1080p 目标码率约 10–12 Mbps，4K 约 35–45 Mbps；音频 AAC、48 kHz、320 kbps（经验值，平台有明确要求时以平台为准）。
 - 快捷键默认写 Windows；macOS 把 Ctrl 换成 Cmd、Alt 换成 Option。不确定的菜单或版本差异，要注明“以当前版本菜单 / Adobe 官方帮助为准”。
+- PR 25.0 起“基本图形”面板由“属性”面板接替，遇到旧教程里的“基本图形”要向用户说明对应关系。
 
 ## 快速路由
 
 | 用户需求 | 先看 |
 | --- | --- |
+| 具体任务想一步步照做（活动视频、自动字幕、音频闪避、绿幕抠像、文字片头、透明素材、AE 模板、调色、竖屏、归档） | [references/recipes.md](references/recipes.md) |
+| 写或修改 AE 表达式、查表达式写法 | [references/expressions.md](references/expressions.md) |
 | PR 流程、快捷键、代理、字幕、音频、调色、导出 | [references/premiere-pro.md](references/premiere-pro.md) |
 | AE 流程、快捷键、关键帧、预合成、表达式、透明输出、性能 | [references/after-effects.md](references/after-effects.md) |
 | AE + PR 联动、导出参数表、常见报错排查 | [references/workflow-export.md](references/workflow-export.md) |
 | 图文完整版技巧 | [docs/ae-pr-tips.md](../../docs/ae-pr-tips.md) |
+
+## 实操配方索引（references/recipes.md）
+
+1. 第一条活动视频：PR 从素材到成片
+2. PR 自动字幕：转录 → 字幕 → 统一样式
+3. PR 音频修复与人声闪避（基本声音）
+4. AE 绿幕抠像：Keylight 标准流程
+5. AE 文字片头：5 秒标题动画
+6. AE 输出透明通道素材给 PR
+7. 修改网上的 AE 模板（安全流程）
+8. PR 调色：先校正、再风格
+9. PR 竖屏 9:16 改编与多机位采访
+10. 交付、归档与换电脑
 
 ## 高频任务模板
 

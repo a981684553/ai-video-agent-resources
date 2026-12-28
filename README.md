@@ -19,7 +19,7 @@
 
 | Skill | 说明 |
 | --- | --- |
-| [ae-pr-video-editing](skills/ae-pr-video-editing/SKILL.md) | 按 Agent Skills 规范编写的 AE / PR 技巧技能包，含快捷键、工作流、表达式、导出与排错参考 |
+| [ae-pr-video-editing](skills/ae-pr-video-editing/SKILL.md) | 按 Agent Skills 规范编写的 AE / PR 技巧技能包，含快捷键、工作流、表达式、导出与排错参考，以及 10 个实操配方 |
 
 安装和使用方法见 [skills/README.md](skills/README.md)。
 
@@ -32,6 +32,7 @@
 
 ## 更新记录
 
+- 2026-12-28：为 ae-pr-video-editing Skill 增加实操配方（recipes.md）与表达式速查（expressions.md），补充元数据并安装为本地 Skill。
 - 2026-12-28：新增 [AE / PR 使用技巧](docs/ae-pr-tips.md)、[场景实战资料](docs/scenarios.md) 和自制 Skill [ae-pr-video-editing](skills/ae-pr-video-editing/SKILL.md)。
 - 2026-12-28：仓库首次创建，整理 4 个分册。
 

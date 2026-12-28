@@ -21,6 +21,8 @@ skills/
 └── ae-pr-video-editing/
     ├── SKILL.md                    # 何时使用 + 工作方式 + 自检清单
     └── references/
+        ├── recipes.md              # 10 个实操配方：活动视频、字幕、闪避、抠像、片头等
+        ├── expressions.md          # AE 表达式速查与报错排查
         ├── premiere-pro.md         # PR 工作流、快捷键、实用技巧
         ├── after-effects.md        # AE 工作流、快捷键、表达式
         └── workflow-export.md      # AE + PR 联动、导出参数、排错
